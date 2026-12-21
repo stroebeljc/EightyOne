@@ -163,8 +163,8 @@ void DebugUpdate(void)
         {
                 StepOutRequested = 0;
                 Dbg->DoNext=false;
+                emulation_stop=1;
                 Dbg->UpdateVals();
-                Dbg->RunStopClick(NULL);
         }
 
         if (Dbg->NMIRetAddr!=-1 || Dbg->INTRetAddr!=-1) return;
